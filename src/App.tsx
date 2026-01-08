@@ -1,4 +1,4 @@
-import { useCallback, useState, type ChangeEvent } from "react";
+import { useState, type ChangeEvent } from "react";
 
 import "./App.css";
 import { MemoizedApp } from "./memoized-component";
@@ -22,7 +22,7 @@ function App() {
     });
   };
 
-  const handleOnClick = useCallback(() => console.log("clicked"), []);
+  const handleOnClick = () => console.log("clicked");
 
   return (
     <>
