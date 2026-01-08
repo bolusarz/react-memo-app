@@ -1,5 +1,5 @@
 /* eslint-disable react-hooks/refs */
-import { memo, useRef } from "react";
+import { useRef } from "react";
 import type { User } from "./types";
 
 interface MyComponentProps {
@@ -23,4 +23,4 @@ function MyComponent(props: Readonly<MyComponentProps>) {
   );
 }
 
-export const MemoizedApp = memo(MyComponent);
+export const MemoizedApp = MyComponent;
